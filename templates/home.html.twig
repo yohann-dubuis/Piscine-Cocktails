@@ -1,0 +1,18 @@
+{% extends 'base.html.twig'%}
+
+{% block metatitle %} 
+    Accueil
+{% endblock metatitle %}
+
+{% block main %}
+
+<main class="main">
+
+	<h1 class="main-title">Les deux derniers cocktails </h1>
+
+	{% include 'partials/cocktail/_loop-cocktail.html.twig' %}
+
+</main>
+
+
+{% endblock main %}

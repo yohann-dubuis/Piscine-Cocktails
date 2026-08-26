@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>{% block metatitle %}{% endblock metatitle %} </title>
+	<link rel="stylesheet" href="{{ asset('assets/css/style.css') }}" type="text/css" />
+
+</head>
+<body>
+
+	<header class="header">
+
+		<img class="logo-header" src="{{ asset('assets/img/logo.webp') }}" alt="logo cocktail" />
+
+		<nav class="nav-header">
+
+			<ul class="nav-menu">
+				<li><a href="{{ path('home') }}" >Accueil</a></li>
+				<li><a href="{{ path('list_cocktails') }}">Liste des cocktail</a></li>
+				<li><a href="{{ path('list-categories') }}">categories</a></li>
+				<li><a href="{{ path('create-cocktail') }}">créer un cocktail</a></li>
+			</ul>
+
+		</nav>
+
+	</header>
+
+{% include 'partials/_aside-ad.html.twig' %}
+
+
+{% block main %}
+{% endblock main %}
+
+{% include 'partials/_footer.twig' %}
